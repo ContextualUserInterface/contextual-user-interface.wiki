@@ -1,0 +1,9 @@
+A rectangular UI Object consisting of 9 rectangular containers with the following states:
+* Balanced: The 9 rectangular containers consist of three rows that are each one-third of the object height and three columns that are each one-third of the object width.
+* North:
+* South:
+* East:
+* West:
+
+Responsive: 
+* Will scale according to the shape of the parent container.
