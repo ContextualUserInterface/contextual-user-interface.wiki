@@ -1,19 +1,18 @@
 A rectangular UI Object consisting of 9 rectangular containers with the following states:
-
-![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/contextual-frame.png)
 * Balanced: The 9 rectangular containers consist of three rows that are each one-third of the object height and three columns that are each one-third of the object width.
-
-![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/contextual-frame-outline.png) 
+![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/contextual-frame.png)
+***
 * Outline: Height of the top and bottom rows is set to 16 pixels. Width of the left and right columns is set to 16 pixels. Container E (the center container) consumes the remaining available space.
-
+![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/contextual-frame-outline.png) 
+***
 * North:
-
+***
 * South:
-
+***
 * East:
-
+***
 * West:
-
+***
 Responsive: 
 * Will scale according to the shape of the parent container.
 
