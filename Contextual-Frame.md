@@ -8,3 +8,9 @@ A rectangular UI Object consisting of 9 rectangular containers with the followin
 
 Responsive: 
 * Will scale according to the shape of the parent container.
+
+Functions:
+* ChangeState(state) - changes the object state
+* SetBackColor(color) - sets the background color
+* SetBorderColor(color) - sets the border color
+* SetBorderVisibility(bool) - shows the outer border if true, hides it if false
