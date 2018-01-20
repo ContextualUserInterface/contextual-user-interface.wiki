@@ -17,7 +17,7 @@ A rectangular UI Object consisting of 9 rectangular containers with the followin
 * Height of the bottom row is set to 16 pixels. 
 * Width of containers D, F, G, and I is set to 16 pixels. 
 * Containers E and H consumes the remaining available width.
-* Containers E consumes the remaining available height.
+* Containers E consume the remaining available height.
 ***
 South:
 ***
