@@ -13,6 +13,7 @@ A rectangular UI Object consisting of 9 rectangular containers with the followin
 ![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/n.png)
 ### North
 * Height of the top row is set to one third of the object height. 
+* Width of containers A, B, and C are set to one third of the object width. 
 * Height of the bottom row is set to 16 pixels. 
 * Width of containers D, F, G, and I is set to 16 pixels. 
 * Containers E and H consumes the remaining available width.
