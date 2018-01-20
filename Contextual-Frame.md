@@ -28,7 +28,7 @@ A rectangular UI Object consisting of 9 rectangular containers with the followin
 * Containers B and E consume the remaining available width.
 * Container E consumes the remaining available height.
 ***
-https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/e.png
+![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/e.png)
 ### East
 * Width of the right column is set to one third of the object width. 
 * Height of containers C, F, and I are set to one third of the object height. 
