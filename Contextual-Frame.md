@@ -34,7 +34,7 @@ A rectangular UI Object consisting of 9 rectangular containers with the followin
 * Height of containers C, F, and I are set to one third of the object height. 
 * Width of the left column is set to 16 pixels. 
 * Height of containers A, B, G, and H is set to 16 pixels. 
-* Containers D and E consume the remaining available height.
+* Height of containers D and E consume the remaining available height.
 * Width of containers B, E, and H consume the remaining available width.
 ***
 * West:
