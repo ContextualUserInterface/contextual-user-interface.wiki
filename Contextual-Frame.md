@@ -11,8 +11,12 @@ A rectangular UI Object consisting of 9 rectangular containers with the followin
 * Container E (the center container) consumes the remaining available space.
 ***
 ![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/n.png)
-###North
-
+### North
+* Height of the top row is set to one third of the object height. 
+* Height of the bottom row is set to 16 pixels. 
+* Width of containers D, F, G, and I is set to 16 pixels. 
+* Containers E and H consumes the remaining available width.
+* Containers E consumes the remaining available height.
 ***
 South:
 ***
