@@ -19,14 +19,14 @@ A rectangular UI Object consisting of 9 rectangular containers with the followin
 * Containers E and H consume the remaining available width.
 * Container E consumes the remaining available height.
 ***
-![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/s.png)
-### South
-* Height of the bottom row is set to one third of the object height. 
-* Width of containers G, H, and I are set to one third of the object width. 
-* Height of the top row is set to 16 pixels. 
-* Width of containers A, C, D, and F is set to 16 pixels. 
-* Containers B and E consume the remaining available width.
-* Container E consumes the remaining available height.
+![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/ne.png)
+### NorthEast
+* Height of containers A, B, C, F and I are set to one third of the object height. 
+* Width of containers A, B, C, F and I are set to one third of the object width. 
+* Height of the containers G and H is set to 16 pixels. 
+* Width of the containers D and G is set to 16 pixels. 
+* Width of containers E and H is set to the remaining available width. 
+* Height of containers D and E is set to the remaining available height. 
 ***
 ![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/e.png)
 ### East
@@ -37,6 +37,33 @@ A rectangular UI Object consisting of 9 rectangular containers with the followin
 * Height of containers D and E consume the remaining available height.
 * Width of containers B, E, and H consume the remaining available width.
 ***
+![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/se.png)
+### SouthEast
+* Height of containers C, F, G, H and I are set to one third of the object height. 
+* Width of containers C, F, G, H and I are set to one third of the object width. 
+* Height of the containers A and B is set to 16 pixels. 
+* Width of the containers A and D is set to 16 pixels. 
+* Width of containers B and E is set to the remaining available width. 
+* Height of containers D and E is set to the remaining available Height. 
+***
+![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/s.png)
+### South
+* Height of the bottom row is set to one third of the object height. 
+* Width of containers G, H, and I are set to one third of the object width. 
+* Height of the top row is set to 16 pixels. 
+* Width of containers A, C, D, and F is set to 16 pixels. 
+* Containers B and E consume the remaining available width.
+* Container E consumes the remaining available height.
+***
+![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/sw.png)
+### SouthWest
+* Height of containers A, D, G, H and I are set to one third of the object height. 
+* Width of containers A, D, G, H and I are set to one third of the object width. 
+* Height of the containers B and C is set to 16 pixels. 
+* Width of the containers C and F is set to 16 pixels. 
+* Width of containers B and E is set to the remaining available width. 
+* Height of containers E and F is set to the remaining available Height. 
+***
 ![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/w.png)
 ### West
 * Width of the left column is set to one third of the object width. 
@@ -46,7 +73,16 @@ A rectangular UI Object consisting of 9 rectangular containers with the followin
 * Height of containers E and F consume the remaining available height.
 * Width of containers B, E, and H consume the remaining available width.
 ***
-Responsive: 
+![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/nw.png)
+### NorthWest
+* Height of containers A, B, C, D and G are set to one third of the object height. 
+* Width of containers A, B, C, D and G are set to one third of the object width. 
+* Height of the containers H and I is set to 16 pixels. 
+* Width of the containers F and I is set to 16 pixels. 
+* Width of containers E and H is set to the remaining available width. 
+* Height of containers E and F is set to the remaining available Height. 
+***
+### Responsive 
 * Will scale according to the shape of the parent container.
 
 Functions:
