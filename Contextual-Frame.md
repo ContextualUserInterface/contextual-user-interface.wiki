@@ -1,17 +1,18 @@
-A rectangular UI Object consisting of 9 rectangular containers with the following states:
+A rectangular UI Object consisting of 9 rectangular containers.
+### States
 ***
 ![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/b.png)
-### Balanced 
+## Balanced 
 * The 9 rectangular containers consist of three rows that are each one-third of the object height and three columns that are each one-third of the object width.
 ***
 ![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/c.png)
-### Outline
+## Outline
 * Height of the top and bottom rows is set to 16 pixels. 
 * Width of the left and right columns is set to 16 pixels. 
 * Container E (the center container) consumes the remaining available space.
 ***
 ![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/n.png)
-### North
+## North
 * Height of the top row is set to one third of the object height. 
 * Width of containers A, B, and C are set to one third of the object width. 
 * Height of the bottom row is set to 16 pixels. 
@@ -20,7 +21,7 @@ A rectangular UI Object consisting of 9 rectangular containers with the followin
 * Container E consumes the remaining available height.
 ***
 ![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/ne.png)
-### NorthEast
+## NorthEast
 * Height of containers A, B, C, F and I are set to one third of the object height. 
 * Width of containers A, B, C, F and I are set to one third of the object width. 
 * Height of the containers G and H is set to 16 pixels. 
@@ -29,7 +30,7 @@ A rectangular UI Object consisting of 9 rectangular containers with the followin
 * Height of containers D and E is set to the remaining available height. 
 ***
 ![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/e.png)
-### East
+## East
 * Width of the right column is set to one third of the object width. 
 * Height of containers C, F, and I are set to one third of the object height. 
 * Width of the left column is set to 16 pixels. 
@@ -38,7 +39,7 @@ A rectangular UI Object consisting of 9 rectangular containers with the followin
 * Width of containers B, E, and H consume the remaining available width.
 ***
 ![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/se.png)
-### SouthEast
+## SouthEast
 * Height of containers C, F, G, H and I are set to one third of the object height. 
 * Width of containers C, F, G, H and I are set to one third of the object width. 
 * Height of the containers A and B is set to 16 pixels. 
@@ -47,7 +48,7 @@ A rectangular UI Object consisting of 9 rectangular containers with the followin
 * Height of containers D and E is set to the remaining available Height. 
 ***
 ![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/s.png)
-### South
+## South
 * Height of the bottom row is set to one third of the object height. 
 * Width of containers G, H, and I are set to one third of the object width. 
 * Height of the top row is set to 16 pixels. 
@@ -56,7 +57,7 @@ A rectangular UI Object consisting of 9 rectangular containers with the followin
 * Container E consumes the remaining available height.
 ***
 ![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/sw.png)
-### SouthWest
+## SouthWest
 * Height of containers A, D, G, H and I are set to one third of the object height. 
 * Width of containers A, D, G, H and I are set to one third of the object width. 
 * Height of the containers B and C is set to 16 pixels. 
@@ -65,7 +66,7 @@ A rectangular UI Object consisting of 9 rectangular containers with the followin
 * Height of containers E and F is set to the remaining available Height. 
 ***
 ![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/w.png)
-### West
+## West
 * Width of the left column is set to one third of the object width. 
 * Height of containers A, D, and G are set to one third of the object height. 
 * Width of the right column is set to 16 pixels. 
@@ -74,7 +75,7 @@ A rectangular UI Object consisting of 9 rectangular containers with the followin
 * Width of containers B, E, and H consume the remaining available width.
 ***
 ![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/nw.png)
-### NorthWest
+## NorthWest
 * Height of containers A, B, C, D and G are set to one third of the object height. 
 * Width of containers A, B, C, D and G are set to one third of the object width. 
 * Height of the containers H and I is set to 16 pixels. 
