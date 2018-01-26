@@ -1,6 +1,6 @@
 A rectangular UI Object that represents a text box with the following states:
 
-*  Basic: Text in the foreground.
+*  Basic: Read-only foreground text.
 *  Outline: Contains left-aligned [contextual button](https://github.com/ContextualUserInterface/contextual-user-interface/wiki/Contextual-Button) and right-aligned text.
 
 Responsive:
