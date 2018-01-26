@@ -2,6 +2,7 @@ A rectangular UI Object consisting of 9 rectangular containers.
 ### Implementation
 * HTML/JavaScript implementation that supports responsiveness as well as the ability to drop other objects into each of the containers, including recursive insertion of instances of this object embedded in the containers.
 ### States
+* All border lines are set to 1 pixel wide.
 ***
 ![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/b.png)
 ## Balanced 
@@ -92,4 +93,25 @@ A rectangular UI Object consisting of 9 rectangular containers.
 * ChangeState(state) - changes the object state
 * SetBackColor(color) - sets the background color
 * SetBorderColor(color) - sets the border color
-* SetBorderVisibility(bool) - shows the outer border if true, hides it if false
+* SetBorderVisibility(bool) - shows the outer border if true, hides it if false. border is initially visible.
+* SetLinesVisibility(bool) - shows the inner lines if true, hides them if false. inner lines are initially invisible.
+***
+### Acceptance Criteria - Render on a Page
+![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/all_states_embedded_unlabeled.png)
+## Render 11 instances of the object as follows:
+* Render Instance 0 in the page rectangle; ChangeState(Outline); SetLinesVisibility(true).
+* Render Instance 1 in container E of instance 0; ChangeState(Balanced); SetLinesVisibility(true).
+* Render Instance 2 in container A of instance 1; ChangeState(NorthWest); SetLinesVisibility(true).
+* Render Instance 3 in container B of instance 1; ChangeState(North); SetLinesVisibility(true).
+* Render Instance 4 in container C of instance 1; ChangeState(NorthEast); SetLinesVisibility(true).
+* Render Instance 5 in container D of instance 1; ChangeState(West); SetLinesVisibility(true).
+* Render Instance 6 in container E of instance 1; ChangeState(Balanced); SetLinesVisibility(true).
+* Render Instance 7 in container F of instance 1; ChangeState(East); SetLinesVisibility(true).
+* Render Instance 8 in container G of instance 1; ChangeState(SouthWest); SetLinesVisibility(true).
+* Render Instance 9 in container H of instance 1; ChangeState(South); SetLinesVisibility(true).
+* Render Instance 10 in container I of instance 1; ChangeState(SouthEast); SetLinesVisibility(true).
+## All instances should scale according to the shape of the rectangle of the page, responding dynamically to resize events.
+ 
+ 
+
+
