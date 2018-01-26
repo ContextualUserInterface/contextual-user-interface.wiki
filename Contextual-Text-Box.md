@@ -8,5 +8,5 @@ Responsive:
 *  Will scale according to contents.
 *  Will position itself centered horizontally inside its parent container 
 *  Will position itself top-aligned inside its parent container, and down according to how many text boxes exist before it in its parent container.
-*  Clicking text may turn text box into [edit box](https://github.com/ContextualUserInterface/contextual-user-interface/wiki/Contextual-Edit-Box).
+*  Responsive to mouse events.
 
