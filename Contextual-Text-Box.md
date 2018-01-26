@@ -7,5 +7,5 @@ Responsive:
 
 *  Will position itself centered horizontally and at the top of its parent container.
 *  Will scale according to contents.
-*  Clicking text may turn box into contextual edit box.
+*  Clicking text may turn text box into [edit box](https://github.com/ContextualUserInterface/contextual-user-interface/wiki/Contextual-Edit-Box).
 
