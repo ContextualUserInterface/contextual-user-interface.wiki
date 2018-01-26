@@ -96,7 +96,7 @@ A rectangular UI Object consisting of 9 rectangular containers.
 * SetBorderVisibility(bool) - shows the outer border if true, hides it if false. border is initially visible.
 * SetLinesVisibility(bool) - shows the inner lines if true, hides them if false. inner lines are initially invisible.
 ***
-### Acceptance Criteria - Render on a Page
+### Acceptance Criteria - Render on a Test Page
 ![](https://github.com/ContextualUserInterface/contextual-user-interface/blob/master/images/wire-frames/contextual-frame/all_states_embedded_unlabeled.png)
 ## Render 11 instances of the object as follows:
 * Render Instance 0 in the page rectangle; ChangeState(Outline); SetLinesVisibility(true).
