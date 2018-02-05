@@ -1,6 +1,6 @@
-An [ember.js](https://guides.emberjs.com) component consisting of 9 rectangular containers.
+An [ember.js](https://emberjs.com) component consisting of 9 rectangular containers, capable of containing 9 [ember.js](https://emberjs.com) components.
 ### Implementation
-* [ember.js](https://guides.emberjs.com) implementation that supports responsiveness as well as the ability to drop other components into each of the containers, including recursive insertion of instances of this component embedded in the containers.
+* [ember.js](https://emberjs.com) implementation that supports responsiveness as well as the ability to drop other components into each of the containers, including recursive insertion of instances of this component embedded in the containers.
 ### States
 * All border lines are set to 1 pixel wide.
 ***
