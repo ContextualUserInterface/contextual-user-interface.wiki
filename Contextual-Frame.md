@@ -1,6 +1,6 @@
 A rectangular UI Object consisting of 9 rectangular containers.
 ### Implementation
-* HTML/JavaScript implementation that supports responsiveness as well as the ability to drop other objects into each of the containers, including recursive insertion of instances of this object embedded in the containers.
+* [ember.js](https://guides.emberjs.com) implementation that supports responsiveness as well as the ability to drop other objects into each of the containers, including recursive insertion of instances of this object embedded in the containers.
 ### States
 * All border lines are set to 1 pixel wide.
 ***
